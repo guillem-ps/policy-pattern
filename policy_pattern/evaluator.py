@@ -79,10 +79,10 @@ class EvaluationContext:
     view: View
     budget: EvaluationBudget
     visited: set[tuple[Subject, ObjectReference, str]] = field(
-        default_factory=lambda: set[tuple[Subject, ObjectReference, str]]()
+        default_factory=set[tuple[Subject, ObjectReference, str]]
     )
     memo: dict[tuple[Subject, ObjectReference, str], bool] = field(
-        default_factory=lambda: dict[tuple[Subject, ObjectReference, str], bool]()
+        default_factory=dict[tuple[Subject, ObjectReference, str], bool]
     )
     node_count: int = 0
     store_read_count: int = 0

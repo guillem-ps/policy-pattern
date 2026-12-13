@@ -29,7 +29,6 @@ Message format — see [`CODE_STYLE.md`](../.github/CODE_STYLE.md) § Errors.
 PP0xx   identifier / value validation       (construction-time)
 PP1xx   model validation                    (compile()-time only)
 PP2xx   evaluation runtime                  (check()-time)
-PP3xx   static analysis warnings            (v1.x, model.analyze())
 PP9xx   storage / adapter errors            (only if a shared category is ever needed —
                                               adapters may raise their own errors instead,
                                               see docs/architecture.md § Errors)

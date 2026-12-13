@@ -199,6 +199,20 @@ def test_evaluation_context_starts_empty() -> None:
 
 
 @mark.unit
+def test_evaluation_contexts_do_not_share_visited_or_memo() -> None:
+    """
+    Test that each EvaluationContext gets its own visited set and memo dict.
+    """
+    store = MemoryTupleStore()
+    with store.snapshot() as view:
+        first = EvaluationContext(view=view, budget=EvaluationBudget())
+        second = EvaluationContext(view=view, budget=EvaluationBudget())
+
+        assert first.visited is not second.visited
+        assert first.memo is not second.memo
+
+
+@mark.unit
 def test_evaluation_context_is_mutable() -> None:
     """
     Test that EvaluationContext fields can be mutated in place — it is deliberately not frozen.
@@ -1314,18 +1328,12 @@ def test_list_objects_reverse_walk_follows_permission_userset_name() -> None:
 def test_list_objects_validates_type_and_name() -> None:
     """Reverse lookup rejects undeclared object types and names just like check()."""
     evaluator = Evaluator(model=_document_model(), store=MemoryTupleStore())
-    missing_errors: list[str] = []
-    for name, object_type, error_type in (
-        ("viewer", "not_a_real_type", UnknownTypeError),
-        ("not_a_real_name", "document", UnknownNameError),
-    ):
-        try:
-            with raises(error_type):
-                evaluator.list_objects(_direct("alice"), name, object_type)
-        except BaseException as error:
-            missing_errors.append(str(error))
 
-    assert missing_errors == []
+    with raises(UnknownTypeError):
+        evaluator.list_objects(_direct("alice"), "viewer", "not_a_real_type")
+
+    with raises(UnknownNameError):
+        evaluator.list_objects(_direct("alice"), "not_a_real_name", "document")
 
 
 @mark.unit

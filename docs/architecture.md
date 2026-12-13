@@ -373,8 +373,8 @@ v1:    Model (Relation/Permission) + compile() + reference and
 v1.x:  explain() with an explicit trust boundary,
        Evaluator.check_many() (batch checks — formerly unscheduled,
        confirmed in scope, built, see below), Evaluator.list_objects(),
-       an invariants API over an explicit fixture set, unused/complexity
-       static warnings, Mermaid/DOT visualization
+       an invariants API over an explicit fixture set, Mermaid/DOT
+       visualization
 v2:    semantic model diff over an explicit fixture set, text DSL,
        OpenFGA/SpiceDB import-export interop
 ```
