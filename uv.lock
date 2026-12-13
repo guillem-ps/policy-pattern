@@ -653,9 +653,9 @@ all = [
     { name = "pytest", specifier = ">=9.1.1" },
     { name = "pytest-randomly", specifier = ">=5.0.0" },
     { name = "python-semantic-release", specifier = ">=9.15.0" },
-    { name = "ruff", specifier = ">=0.16.7" },
+    { name = "ruff", specifier = ">=0.17.7" },
     { name = "testcontainers", extras = ["postgres"], specifier = ">=4.15.0" },
-    { name = "ty", specifier = ">=0.0.80" },
+    { name = "ty", specifier = ">=1.4.0" },
 ]
 coverage = [{ name = "coverage", extras = ["toml"], specifier = ">=7.0.0" }]
 dev = [
@@ -666,15 +666,15 @@ dev = [
     { name = "pytest", specifier = ">=9.1.1" },
     { name = "pytest-randomly", specifier = ">=5.0.0" },
     { name = "python-semantic-release", specifier = ">=9.15.0" },
-    { name = "ruff", specifier = ">=0.16.7" },
+    { name = "ruff", specifier = ">=0.17.7" },
     { name = "testcontainers", extras = ["postgres"], specifier = ">=4.15.0" },
-    { name = "ty", specifier = ">=0.0.80" },
+    { name = "ty", specifier = ">=1.4.0" },
 ]
 develop = [{ name = "pre-commit", specifier = ">=4.0.0" }]
-format = [{ name = "ruff", specifier = ">=0.16.7" }]
+format = [{ name = "ruff", specifier = ">=0.17.7" }]
 lint = [
-    { name = "ruff", specifier = ">=0.16.7" },
-    { name = "ty", specifier = ">=0.0.80" },
+    { name = "ruff", specifier = ">=0.17.7" },
+    { name = "ty", specifier = ">=1.4.0" },
 ]
 release = [{ name = "python-semantic-release", specifier = ">=9.15.0" }]
 test = [
