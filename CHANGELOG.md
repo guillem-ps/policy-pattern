@@ -2,6 +2,38 @@
 
 <!-- version list -->
 
+## v0.7.2 (2026-12-13)
+
+### Bug Fixes
+
+- **tests**: Update comments to clarify TypeError for abstract class instantiation
+  ([`00f7a21`](https://github.com/guillem-ps/policy-pattern/commit/00f7a217ca79692f0cc5ffd270b7112eaf7be46a))
+
+### Build System
+
+- **deps**: Align tool floors and ruff hook with locked versions
+  ([`491aa86`](https://github.com/guillem-ps/policy-pattern/commit/491aa8640d4f7d6e565096a1d56b7d09af5888cc))
+
+- **deps**: Bump astral-sh/setup-uv from 4.2.0 to 10.3.3
+  ([`097802a`](https://github.com/guillem-ps/policy-pattern/commit/097802a3101a2da93ee02f44e34e9708830b135e))
+
+- **deps**: Bump the codeql-action group across 1 directory with 2 updates
+  ([`75fc078`](https://github.com/guillem-ps/policy-pattern/commit/75fc0781e2842b193b70559a460e3a20dc4d86c0))
+
+- **deps**: Upgrade locked dependencies
+  ([`603742e`](https://github.com/guillem-ps/policy-pattern/commit/603742e0141e09ca420e84e37965148cf38d87fa))
+
+### Chores
+
+- Sync uv.lock and CITATION.cff date with released version
+  ([`7338a79`](https://github.com/guillem-ps/policy-pattern/commit/7338a79635b29987fc5f648dd5d102bc26997f70))
+
+### Continuous Integration
+
+- **codeQL**: Remove upload option from CodeQL analysis step
+  ([`6c66198`](https://github.com/guillem-ps/policy-pattern/commit/6c6619856ac8fc273438b3bfaec530640c18c844))
+
+
 ## v0.7.1 (2026-11-16)
 
 ### Bug Fixes
