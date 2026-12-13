@@ -2,6 +2,24 @@
 
 <!-- version list -->
 
+## v0.7.3 (2026-12-13)
+
+### Chores
+
+- Sync uv.lock and CITATION.cff date with released version
+  ([`d86b2db`](https://github.com/guillem-ps/policy-pattern/commit/d86b2dbfd9f3f56bd9b4278c71435aafe291b662))
+
+### Documentation
+
+- Drop static warnings from v1.x scope and PP3xx range
+  ([`31ed2c7`](https://github.com/guillem-ps/policy-pattern/commit/31ed2c724d9c9b77b017c045d031db930181fc4b))
+
+### Refactoring
+
+- Address CodeQL notes in evaluator and list_objects test
+  ([`980ce33`](https://github.com/guillem-ps/policy-pattern/commit/980ce3329c73316437a72e24a7e9478948a6cdee))
+
+
 ## v0.7.2 (2026-12-13)
 
 ### Bug Fixes
