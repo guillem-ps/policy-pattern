@@ -80,7 +80,7 @@ def test_tuple_store_cannot_be_instantiated_directly() -> None:
     Test that TupleStore cannot be instantiated directly — it is an ABC.
     """
     with raises(TypeError):
-        TupleStore()  # pyright: ignore[reportAbstractUsage] # ty: ignore[call-non-callable]
+        TupleStore()  # pyright: ignore[reportAbstractUsage] # ty: ignore[abstract-class-instantiation]
 
 
 @mark.unit
@@ -89,7 +89,7 @@ def test_view_cannot_be_instantiated_directly() -> None:
     Test that View cannot be instantiated directly — it is an ABC.
     """
     with raises(TypeError):
-        View()  # pyright: ignore[reportAbstractUsage] # ty: ignore[call-non-callable]
+        View()  # pyright: ignore[reportAbstractUsage] # ty: ignore[abstract-class-instantiation]
 
 
 @mark.unit
