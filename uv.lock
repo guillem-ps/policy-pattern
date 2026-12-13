@@ -589,7 +589,7 @@ wheels = [
 
 [[package]]
 name = "policy-pattern"
-version = "0.7.2"
+version = "0.7.3"
 source = { editable = "." }
 
 [package.dev-dependencies]
