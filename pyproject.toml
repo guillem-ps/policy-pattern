@@ -48,8 +48,8 @@ module-root = "."
 [dependency-groups]
 coverage = ["coverage[toml]>=7.0.0"]
 develop = ["pre-commit>=4.0.0"]
-format = ["ruff>=0.16.7"]
-lint = ["ruff>=0.16.7", "ty>=0.0.80"]
+format = ["ruff>=0.17.7"]
+lint = ["ruff>=0.17.7", "ty>=1.4.0"]
 release = ["python-semantic-release>=9.15.0"]
 test = [
     "psycopg-pool>=3.3.3",
@@ -186,7 +186,7 @@ combine-as-imports = true
 missing-override-decorator = "error"
 missing-type-argument = "error"
 possibly-unresolved-reference = "warn"
-unsound-return-statement = "error"
+unsound-return = "error"
 
 [tool.semantic_release]
 allow_zero_version = true

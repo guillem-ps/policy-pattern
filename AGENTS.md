@@ -150,8 +150,7 @@ workflow):
   blocks a merge on its own).
 - `lint.yaml`: `ruff format --check`, `ruff check`, `ty check` — the same checks pre-commit already runs locally, enforced again in CI.
 - `secrets.yaml`: gitleaks, same as pre-commit.
-- `codeql.yaml`: CodeQL static analysis (`security-extended` + `security-and-quality`) — only runs for real once the repo is public;
-  GitHub Advanced Security gates it on private repos.
+- `codeql.yaml`: CodeQL static analysis (`security-extended` + `security-and-quality`).
 
 Dependency audit (e.g. `pip-audit`) is not wired yet.
 
